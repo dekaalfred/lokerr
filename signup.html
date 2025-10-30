@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loker | Sign Up</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header>
+    <div class="logo">
+      <img src="https://i.ibb.co/1QJg8kR/loker-logo.png" alt="logo">
+    </div>
+
+    <div class="search-box">
+      <input type="text" placeholder="Search">
+    </div>
+
+    <nav>
+      <ul id="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Lowongan Pekerjaan</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#">Login</a></li>
+      </ul>
+    </nav>
+
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </header>
+
+  <!-- ===== SIGN UP BOX ===== -->
+  <section class="container">
+    <div class="signup-box">
+      <img src="https://i.ibb.co/F7ZPgHp/signup-image.jpg" alt="signup">
+      <div class="form-section">
+        <h2>Sign Up Ur Account</h2>
+        <p>Susah cari kerja? loker solusinya!!</p>
+
+        <form>
+          <input type="email" placeholder="Email" required>
+          <input type="password" placeholder="Password" required>
+          <button class="btn-signup" type="submit">Sign Up</button>
+        </form>
+
+        <div class="divider">or</div>
+
+        <div class="google-btn">
+          <img src="https://www.svgrepo.com/show/355037/google.svg" alt="google"> Continue with Google
+        </div>
+
+        <div class="bottom-text">
+          Doesn’t have an account? <a href="#">Sign Up</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="footer-left">
+      <img src="https://i.ibb.co/1QJg8kR/loker-logo.png" alt="logo" width="100"><br><br>
+      <p>
+        Buat lo semua yang nganggur ayo jangan malas!<br>
+        Ini udah disediain berbagai macam jenis pekerjaan<br>
+        apply nya juga gampang<br>
+        AYO KERJA!!!
+      </p>
+    </div>
+
+    <div class="footer-right">
+      <div>
+        <h4>Lowongan</h4>
+        <ul>
+          <li><a href="#">Lapangan</a></li>
+          <li><a href="#">Remote</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Informasi</h4>
+        <ul>
+          <li><a href="#">Kontak</a></li>
+          <li><a href="#">Tentang Kita</a></li>
+          <li><a href="#">Bisnis</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <ul>
+          <li><a href="#">Help</a></li>
+          <li><a href="#">Afiliasi</a></li>
+          <li><a href="#">Daftar Lowongan</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-icons">
+      <a href="#">✉️</a>
+      <a href="#">🐦</a>
+      <a href="#">📷</a>
+    </div>
+  </footer>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('nav-links');
+
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+  </script>
+
+</body>
+</html>

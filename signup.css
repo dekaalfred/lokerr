@@ -1,0 +1,291 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #fff;
+  color: #333;
+}
+
+/* ===== NAVBAR ===== */
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 60px;
+  border-bottom: 1px solid #ddd;
+  background: #fff;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.logo img {
+  height: 30px;
+}
+
+.search-box input {
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  padding: 5px 15px;
+  width: 220px;
+  outline: none;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #000;
+  font-weight: 400;
+}
+
+nav ul li a:hover {
+  color: #f97316;
+}
+
+/* ===== HAMBURGER ===== */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 4px;
+}
+
+.hamburger span {
+  width: 22px;
+  height: 2px;
+  background-color: #333;
+  transition: 0.3s;
+}
+
+/* ===== SIGN UP SECTION ===== */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+}
+
+.signup-box {
+  display: flex;
+  background: #fff;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  border-radius: 6px;
+  overflow: hidden;
+  width: 850px;
+  max-width: 95%;
+}
+
+.signup-box img {
+  width: 50%;
+  object-fit: cover;
+}
+
+.form-section {
+  padding: 40px;
+  width: 50%;
+}
+
+.form-section h2 {
+  color: #f97316;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.form-section p {
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+input[type="email"],
+input[type="password"] {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  font-size: 14px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.btn-signup {
+  background-color: #f97316;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 25px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s;
+  width: 100%;
+}
+
+.btn-signup:hover {
+  background-color: #e25e00;
+}
+
+.divider {
+  text-align: center;
+  margin: 20px 0;
+  color: #999;
+  position: relative;
+}
+
+.divider::before,
+.divider::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  width: 35%;
+  height: 1px;
+  background: #ccc;
+}
+
+.divider::before { left: 0; }
+.divider::after { right: 0; }
+
+.google-btn {
+  border: 1px solid #ccc;
+  padding: 10px;
+  border-radius: 6px;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.google-btn img {
+  width: 18px;
+}
+
+.bottom-text {
+  margin-top: 10px;
+  text-align: center;
+  font-size: 13px;
+  color: #555;
+}
+
+.bottom-text a {
+  color: #f97316;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding: 50px 60px;
+  border-top: 1px solid #ddd;
+  background-color: #fff;
+}
+
+.footer-left p {
+  max-width: 280px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.footer-right {
+  display: flex;
+  gap: 60px;
+  font-size: 14px;
+}
+
+.footer-right div h4 {
+  color: #f97316;
+  margin-bottom: 10px;
+}
+
+.footer-right ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-right ul li {
+  margin-bottom: 6px;
+}
+
+.footer-right ul li a {
+  text-decoration: none;
+  color: #000;
+}
+
+.footer-right ul li a:hover {
+  color: #f97316;
+}
+
+.footer-icons {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+}
+
+.footer-icons a {
+  color: #000;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+  header {
+    padding: 15px 25px;
+  }
+
+  nav ul {
+    display: none;
+    position: absolute;
+    top: 70px;
+    right: 25px;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    flex-direction: column;
+    width: 180px;
+    padding: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  }
+
+  nav ul.active {
+    display: flex;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .signup-box {
+    flex-direction: column;
+  }
+
+  .signup-box img {
+    width: 100%;
+  }
+
+  .form-section {
+    width: 100%;
+  }
+
+  footer {
+    flex-direction: column;
+    gap: 40px;
+  }
+}

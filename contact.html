@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="contact.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+</head>
+<body>
+    <header>
+  <nav class="navbar" data-aos="fade-down">
+    <div class="logo">
+      <img src="images/logo.png" alt="Logo LoKer">
+    </div>
+    <ul class="nav-links">
+      <li><a href="landing.html">Home</a></li>
+      <li><a href="loker.html">Lowongan Pekerjaan</a></li>
+      <li><a href="#">Contact</a></li>
+      <li><a href="login.html">Login</a></li>
+    </ul>
+  </nav>
+</header>
+      <br><br><br>
+      <div class="banner" data-aos="fade-up">
+        <h1>Contact Us</h1>
+      </div>
+    <section class="container-aa" id="Contact" data-aos="fade-left" data-aos-duration="1200">
+            <span class="big-circle"></span>
+            <div class="form">
+            <div class="contact-info">
+                <h3 class="title">Let's get in touch</h3>
+                <p class="text">
+                Tertarik bos? langsung bisa isi form ajah bray
+                dijamin kinerja mantap cekatan dan benar
+                </p>
+                <div class="info">
+                <div class="information">
+                    <img src="img contact/IMG-20251010-WA0892.jpg" class="icon" alt="" />
+                    <p>Jl.Patriot no.66, Purwokerto Selatan</p>
+                </div>
+                <div class="information">
+                    <img src="img contact/IMG-20251010-WA0886.jpg" class="icon" alt="" />
+                    <p>adithiafarras12@gmail.com</p>
+                </div>
+                <div class="information">
+                    <img src="img contact/IMG-20251010-WA0891.jpg" class="icon" alt="" />
+                    <p>+62 813 8304 5066</p>
+                </div>
+                </div>
+    
+                
+            </div>
+    
+            <div class="contact-form">
+                <span class="circle one"></span>
+                <span class="circle two"></span>
+    
+                <form action="process_contact.php" method="post" autocomplete="off">
+                <h3 class="title">Contact us</h3>
+                <div class="input-container">
+                    <input type="text" name="name" class="input" required/>
+                    <label for="">Username</label>
+                    <span>Username</span>
+                </div>
+                <div class="input-container">
+                    <input type="email" name="email" class="input" required/>
+                    <label for="">Email</label>
+                    <span>Email</span>
+                </div>
+                <div class="input-container">
+                    <input type="tel" name="phone" class="input" required/>
+                    <label for="">Phone</label>
+                    <span>Phone</span>
+                </div>
+                <div class="input-container textarea">
+                    <textarea name="message" class="input" required></textarea>
+                    <label for="">Message</label>
+                    <span>Message</span>
+                </div>
+                <input type="submit" value="Send" class="btnsend" />
+                </form>
+            </div>
+            </div>
+        </section>
+        <footer data-aos="fade-up">
+  <div class="footer-content">
+    <div class="footer-left">
+      <img src="images/logo.png" alt="Logo LoKer" class="footer-logo">
+      <p>
+        Buat lo semua yang nganggur ayo jangan malas! <br>
+        Ini udah disediain berbagai macam jenis pekerjaan apply nya juga gampang <br>
+        AYO KERJA!!!
+      </p>
+    </div>
+    <div class="footer-right">
+      <div class="footer-col" data-aos="fade-up" data-aos-delay="100">
+        <h4>Lowongan</h4>
+        <p>Lapangan</p>
+        <p>Remote</p>
+      </div>
+      <div class="footer-col" data-aos="fade-up" data-aos-delay="200">
+        <h4>Informasi</h4>
+        <p>Kontak</p>
+        <p>Tentang Kita</p>
+        <p>Bisnis</p>
+      </div>
+      <div class="footer-col" data-aos="fade-up" data-aos-delay="300">
+        <h4>Support</h4>
+        <p>Help</p>
+        <p>Affiliasi</p>
+        <p>Daftar Lowongan</p>
+      </div>
+    </div>
+  </div>
+  <!-- Bagian ikon sosial media -->
+<div class="footer-socials">
+  <!-- Instagram -->
+  <a href="https://www.instagram.com/official.loker?igsh=c2d1eDZ0bjJ1aWRn" target="_blank" rel="noopener">
+    <img src="sosmed/image 4 (1).png" alt="Instagram">
+  </a>
+
+  <!-- Gmail (kirim email langsung) -->
+  <a href="mailto:lokerkita@gmail.com?subject=Lamaran%20Kerja&body=Halo%20Tim%20Lokerkita,%0A%0ASaya%20ingin%20bertanya%20tentang%20lowongan%20yang%20tersedia." target="_blank" rel="noopener">
+    <img src="sosmed/mail.png" alt="Gmail">
+  </a>
+
+  <!-- Twitter -->
+  <a href="https://x.com/Lokerkuuuu?t=U84mlDreUJ5AxyMcI6isYQ&s=09" target="_blank" rel="noopener">
+    <img src="sosmed/image 5.png" alt="Twitter">
+  </a>
+</div>
+    <hr class="footer-line">
+  </div>
+</footer>
+        <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 1000,  // kecepatan animasi
+      once: true,      // animasi hanya jalan sekali
+      offset: 100      // jarak trigger animasi
+    });
+  </script>
+  <script src="contact.js"></script>
+</body>
+</html>
